@@ -1,1 +1,1 @@
-Welcome to the graphql-auth wiki!
+* [How to get up and running](https://github.com/pearce89/graphql-auth/wiki/How-to-get-up-and-running)
